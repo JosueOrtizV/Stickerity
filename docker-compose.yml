@@ -37,6 +37,7 @@ services:
 
   backend:
     container_name: stickerity-backend
+    init: true
     build:
       context: ./backend
       dockerfile: Dockerfile
